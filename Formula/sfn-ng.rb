@@ -1,8 +1,8 @@
 class SfnNg < Formula
   desc "Arvato SFN-NG"
   homepage "https://github.com/arvatoaws-labs/sfn-ng"
-  url "https://github.com/arvatoaws-labs/sfn-ng/archive/refs/tags/v0.3.6.tar.gz"
-  sha256 "0d6f23634f22518c08555dcc9ed59a5eeda58434328d008c52d6ac2923816cac"
+  url "https://github.com/arvatoaws-labs/sfn-ng/archive/refs/tags/v0.3.7.tar.gz"
+  sha256 "2e84dc5d83b8a549d106f0d57679fc22aca825d17d7da0fb80e4d0f98f980c1b"
   license "GPL-3.0"
 
   # livecheck do
